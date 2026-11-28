@@ -3,15 +3,8 @@
     "topic": "Edge AI",
     "direction": "↓",
     "status": "Declining",
-    "recent_count": 5,
-    "historical_count": 20
-  },
-  {
-    "topic": "Federated Learning",
-    "direction": "↓",
-    "status": "Declining",
-    "recent_count": 2,
-    "historical_count": 3
+    "recent_count": 4,
+    "historical_count": 21
   },
   {
     "topic": "Resource Allocation",
@@ -19,6 +12,13 @@
     "status": "Declining",
     "recent_count": 2,
     "historical_count": 8
+  },
+  {
+    "topic": "Federated Learning",
+    "direction": "↓",
+    "status": "Declining",
+    "recent_count": 1,
+    "historical_count": 4
   },
   {
     "topic": "Computation Offloading",
