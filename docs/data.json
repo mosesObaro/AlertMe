@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-11-30",
-    "total_items": 79,
+    "last_updated": "2026-12-02",
+    "total_items": 78,
     "high_relevance_count": 49,
     "papers_count": 36,
     "conferences_count": 9,
@@ -14,15 +14,8 @@
       "topic": "Edge AI",
       "direction": "↓",
       "status": "Declining",
-      "recent_count": 4,
-      "historical_count": 21
-    },
-    {
-      "topic": "Resource Allocation",
-      "direction": "↓",
-      "status": "Declining",
-      "recent_count": 2,
-      "historical_count": 8
+      "recent_count": 3,
+      "historical_count": 22
     },
     {
       "topic": "Federated Learning",
@@ -37,6 +30,13 @@
       "status": "Declining",
       "recent_count": 1,
       "historical_count": 3
+    },
+    {
+      "topic": "Resource Allocation",
+      "direction": "↓",
+      "status": "Declining",
+      "recent_count": 1,
+      "historical_count": 9
     },
     {
       "topic": "TinyML",
@@ -7620,52 +7620,6 @@
       "alert_mode": "weekly"
     },
     {
-      "title": "[Code/Benchmark] joaquintides/virtual_vector_benchmarks (★ 0)",
-      "url": "https://github.com/joaquintides/virtual_vector_benchmarks",
-      "source": "GitHub Open Source",
-      "source_tier": "tier1_academic_standards",
-      "item_type": "benchmark_code",
-      "authors": [
-        "joaquintides"
-      ],
-      "doi": null,
-      "arxiv_id": null,
-      "publication_date": "2026-11-30",
-      "discovery_date": "2026-11-30",
-      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
-      "venue": "GitHub",
-      "topics": [],
-      "institution": "",
-      "location": "",
-      "deadline": null,
-      "is_urgent": false,
-      "id": "item_64f31e6730f82f83",
-      "score": {
-        "topic_score": 2.2,
-        "credibility_score": 2.5,
-        "recency_score": 1.5,
-        "stage_boost": 0.0,
-        "phd_boost": 0.5,
-        "negative_penalty": 0.0,
-        "final_score": 6.7,
-        "matched_topics": [
-          "Edge Computing"
-        ],
-        "reasons": [
-          "✓ Primary topic match: Edge Computing (Abstract)",
-          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
-          "✓ Freshly published (0d ago) (+1.5)",
-          "✓ Open Benchmark / Research Artifact (+0.5)"
-        ]
-      },
-      "intelligence": null,
-      "opportunity_data": null,
-      "raw_metadata": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    {
       "title": "IoT Solutions World Congress 2027 (IOTSWC 2027)",
       "url": "https://www.iotsworldcongress.com/",
       "source": "Fira de Barcelona / Industrial IoT Consortium (Industry Event Announcements)",
@@ -7676,8 +7630,8 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-11-30",
-      "discovery_date": "2026-11-30",
+      "publication_date": "2026-12-02",
+      "discovery_date": "2026-12-02",
       "abstract": "[Industry Conference] International executive and technical event dedicated to industrial IoT platforms, cyber-physical automation, connected sensors, and intelligent edge AI. Dates: 2027-05-18 to 2027-05-20. Location: Barcelona, Spain (hybrid). Registration Fee: Free (Digital Expo Pass) / €750 (Full Congress). Subsidies: Free Digital Visitor Pass: 100% Free online access to keynote livestreams and exhibition showcases; Academic Full Congress Pass: €150 (80% discount vs regular €750).",
       "venue": "IoT Solutions World Congress 2027 (IOTSWC 2027) — Barcelona, Spain",
       "topics": [
@@ -7771,14 +7725,14 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-11-30",
-      "discovery_date": "2026-11-30",
+      "publication_date": "2026-12-02",
+      "discovery_date": "2026-12-02",
       "abstract": "7th Edge Computing Workshop [Zhytomyr, Ukraine] [Apr 2, 2027 - Apr 2, 2027]",
       "venue": "Conference CFP",
       "topics": [
+        "IoT",
         "Distributed Systems",
-        "Edge Computing",
-        "IoT"
+        "Edge Computing"
       ],
       "institution": "",
       "location": "",
