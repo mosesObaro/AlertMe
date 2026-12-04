@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-12-03",
-    "total_items": 80,
+    "last_updated": "2026-12-04",
+    "total_items": 83,
     "high_relevance_count": 49,
     "papers_count": 38,
     "conferences_count": 9,
@@ -7620,6 +7620,144 @@
       "alert_mode": "weekly"
     },
     {
+      "title": "[Code/Benchmark] lmartinezal-hub/peer_benchmarking_agent (★ 0)",
+      "url": "https://github.com/lmartinezal-hub/peer_benchmarking_agent",
+      "source": "GitHub Open Source",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "benchmark_code",
+      "authors": [
+        "lmartinezal-hub"
+      ],
+      "doi": null,
+      "arxiv_id": null,
+      "publication_date": "2026-12-04",
+      "discovery_date": "2026-12-04",
+      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
+      "venue": "GitHub",
+      "topics": [],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "item_c6b755db1129b1a3",
+      "score": {
+        "topic_score": 2.2,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 0.0,
+        "phd_boost": 0.5,
+        "negative_penalty": 0.0,
+        "final_score": 6.7,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Abstract)",
+          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
+          "✓ Freshly published (0d ago) (+1.5)",
+          "✓ Open Benchmark / Research Artifact (+0.5)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
+      "raw_metadata": {
+        "stars": 0,
+        "forks": 0
+      }
+    },
+    {
+      "title": "[Code/Benchmark] vm7608/liar2-benchmark-integrity (★ 0)",
+      "url": "https://github.com/vm7608/liar2-benchmark-integrity",
+      "source": "GitHub Open Source",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "benchmark_code",
+      "authors": [
+        "vm7608"
+      ],
+      "doi": null,
+      "arxiv_id": null,
+      "publication_date": "2026-12-04",
+      "discovery_date": "2026-12-04",
+      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
+      "venue": "GitHub",
+      "topics": [],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "item_5f781147b98a1c7b",
+      "score": {
+        "topic_score": 2.2,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 0.0,
+        "phd_boost": 0.5,
+        "negative_penalty": 0.0,
+        "final_score": 6.7,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Abstract)",
+          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
+          "✓ Freshly published (0d ago) (+1.5)",
+          "✓ Open Benchmark / Research Artifact (+0.5)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
+      "raw_metadata": {
+        "stars": 0,
+        "forks": 0
+      }
+    },
+    {
+      "title": "[Code/Benchmark] badsgahhl/graphql-benchmarks (★ 0)",
+      "url": "https://github.com/badsgahhl/graphql-benchmarks",
+      "source": "GitHub Open Source",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "benchmark_code",
+      "authors": [
+        "badsgahhl"
+      ],
+      "doi": null,
+      "arxiv_id": null,
+      "publication_date": "2026-12-04",
+      "discovery_date": "2026-12-04",
+      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
+      "venue": "GitHub",
+      "topics": [],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "item_1661531294344628",
+      "score": {
+        "topic_score": 2.2,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 0.0,
+        "phd_boost": 0.5,
+        "negative_penalty": 0.0,
+        "final_score": 6.7,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Abstract)",
+          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
+          "✓ Freshly published (0d ago) (+1.5)",
+          "✓ Open Benchmark / Research Artifact (+0.5)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
+      "raw_metadata": {
+        "stars": 0,
+        "forks": 0
+      }
+    },
+    {
       "title": "IoT Solutions World Congress 2027 (IOTSWC 2027)",
       "url": "https://www.iotsworldcongress.com/",
       "source": "Fira de Barcelona / Industrial IoT Consortium (Industry Event Announcements)",
@@ -7630,8 +7768,8 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-12-03",
-      "discovery_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "discovery_date": "2026-12-04",
       "abstract": "[Industry Conference] International executive and technical event dedicated to industrial IoT platforms, cyber-physical automation, connected sensors, and intelligent edge AI. Dates: 2027-05-18 to 2027-05-20. Location: Barcelona, Spain (hybrid). Registration Fee: Free (Digital Expo Pass) / €750 (Full Congress). Subsidies: Free Digital Visitor Pass: 100% Free online access to keynote livestreams and exhibition showcases; Academic Full Congress Pass: €150 (80% discount vs regular €750).",
       "venue": "IoT Solutions World Congress 2027 (IOTSWC 2027) — Barcelona, Spain",
       "topics": [
@@ -7725,13 +7863,13 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-12-03",
-      "discovery_date": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "discovery_date": "2026-12-04",
       "abstract": "7th Edge Computing Workshop [Zhytomyr, Ukraine] [Apr 2, 2027 - Apr 2, 2027]",
       "venue": "Conference CFP",
       "topics": [
-        "IoT",
         "Edge Computing",
+        "IoT",
         "Distributed Systems"
       ],
       "institution": "",
@@ -7779,7 +7917,7 @@
       "doi": null,
       "arxiv_id": "2611.39025v1",
       "publication_date": "2026-11-28",
-      "discovery_date": "2026-12-03",
+      "discovery_date": "2026-12-04",
       "abstract": "Multi-UAV mobile edge computing couples motion, bandwidth, CPU-frequency, and offloading decisions under stochastic arrivals and per-task deadlines. Because demand and user mobility evolve regardless of fleet actions, online control must separate what cannot be influenced from what can and replan in real time. Existing world-model controllers learn a single action-conditioned transition, spending capacity on exogenous variation that cannot change action rankings, and are usually validated on synthetic demand. This paper presents the real-trace world model (RTWM), a planning framework built around a trace-calibrated factorized world model for deadline-aware UAV edge computing, calibrated on three city-scale traces replayed at 10-minute resolution. Action-free ensembles forecast the demand field and representative-user dynamics; an action-conditioned component propagates service outcomes, queue backlogs, motion, and batteries for all candidate sequences over one shared exogenous rollout; and a reset-mean cross-entropy planner with ensemble-disagreement penalty and terminal value selects an action at every 600 s slot under fixed candidate, horizon, and CEM-iteration budgets. On regular days it has the highest observed mean deadline satisfaction in two of three cities and remains close elsewhere.",
       "venue": "arXiv CS",
       "topics": [
@@ -7799,13 +7937,13 @@
         "negative_penalty": 0.0,
         "final_score": 6.5,
         "matched_topics": [
-          "Mobile Edge Computing",
-          "Edge Computing"
+          "Edge Computing",
+          "Mobile Edge Computing"
         ],
         "reasons": [
           "✓ Primary topic match: Edge Computing (Title), Mobile Edge Computing (Abstract)",
           "✓ Tier 1 Academic/Standards source: arXiv (+2.5)",
-          "✓ Published within last week (5d ago) (+1.2)"
+          "✓ Published within last week (6d ago) (+1.2)"
         ]
       },
       "intelligence": null,
@@ -7830,7 +7968,7 @@
       "doi": null,
       "arxiv_id": "2611.38743v1",
       "publication_date": "2026-11-28",
-      "discovery_date": "2026-12-03",
+      "discovery_date": "2026-12-04",
       "abstract": "Building automation increasingly requires edge systems that can interpret ambiguous, multilingual, and context-dependent requests while checking structured outputs before device dispatch. We present SmartIntent, a serverless edge-intelligence architecture combining local large language model (LLM) intent services, device-state aggregation, a context-grounded JSON interface, deterministic pre-dispatch checks, orchestration, and device microservices. We adapt two compact LLMs with LoRA and evaluate them against compact, medium, and large local models and remote API baselines on a 2,000-instance Chinese-English-French test set. We distinguish offline structured-intent metrics from deployment-level validity, latency, and energy. The strongest adapted model, Qwen3.5-4B+LoRA, improves over its base model by 22.8, 20.9, and 13.1 percentage points in clarification handling, device identification, and action-parameter correctness, respectively. It matches or exceeds Qwen3.6-27B in format compliance and clarification handling and remains 1.0 and 1.9 percentage points below it in device and action-parameter correctness, respectively. In a local K3s/Knative deployment, it improves valid-output rate over its base model by 10.0--14.9 percentage points and reduces baseline-adjusted run-level energy by 5.2--18.4%, with a latency increase of 10.9--16.6%. For Qwen3.5-4B+LoRA, thinking mode adds at most 1.6 percentage points to output validity but increases latency by 58.2--118.2% and energy by 78.5--152.2%. These results show that compact local LLM services with deterministic output checks can support structured intent generation for execution-oriented building automation under controlled edge-deployment conditions while exposing clear validity-latency-energy trade-offs.",
       "venue": "arXiv CS",
       "topics": [
@@ -7856,7 +7994,7 @@
         "reasons": [
           "✓ Primary topic match: Edge Intelligence (Title)",
           "✓ Tier 1 Academic/Standards source: arXiv (+2.5)",
-          "✓ Published within last week (5d ago) (+1.2)"
+          "✓ Published within last week (6d ago) (+1.2)"
         ]
       },
       "intelligence": null,
