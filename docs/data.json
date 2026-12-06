@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_updated": "2026-12-06",
-    "total_items": 80,
+    "total_items": 78,
     "high_relevance_count": 49,
     "papers_count": 36,
     "conferences_count": 9,
@@ -7620,98 +7620,6 @@
       "alert_mode": "weekly"
     },
     {
-      "title": "[Code/Benchmark] jlopez1967/exactor-zk-benchmarks (★ 0)",
-      "url": "https://github.com/jlopez1967/exactor-zk-benchmarks",
-      "source": "GitHub Open Source",
-      "source_tier": "tier1_academic_standards",
-      "item_type": "benchmark_code",
-      "authors": [
-        "jlopez1967"
-      ],
-      "doi": null,
-      "arxiv_id": null,
-      "publication_date": "2026-12-06",
-      "discovery_date": "2026-12-06",
-      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
-      "venue": "GitHub",
-      "topics": [],
-      "institution": "",
-      "location": "",
-      "deadline": null,
-      "is_urgent": false,
-      "id": "item_9038c8439f4a1327",
-      "score": {
-        "topic_score": 2.2,
-        "credibility_score": 2.5,
-        "recency_score": 1.5,
-        "stage_boost": 0.0,
-        "phd_boost": 0.5,
-        "negative_penalty": 0.0,
-        "final_score": 6.7,
-        "matched_topics": [
-          "Edge Computing"
-        ],
-        "reasons": [
-          "✓ Primary topic match: Edge Computing (Abstract)",
-          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
-          "✓ Freshly published (0d ago) (+1.5)",
-          "✓ Open Benchmark / Research Artifact (+0.5)"
-        ]
-      },
-      "intelligence": null,
-      "opportunity_data": null,
-      "raw_metadata": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    {
-      "title": "[Code/Benchmark] wohewun13/audio-studio-benchmark-task (★ 0)",
-      "url": "https://github.com/wohewun13/audio-studio-benchmark-task",
-      "source": "GitHub Open Source",
-      "source_tier": "tier1_academic_standards",
-      "item_type": "benchmark_code",
-      "authors": [
-        "wohewun13"
-      ],
-      "doi": null,
-      "arxiv_id": null,
-      "publication_date": "2026-12-06",
-      "discovery_date": "2026-12-06",
-      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
-      "venue": "GitHub",
-      "topics": [],
-      "institution": "",
-      "location": "",
-      "deadline": null,
-      "is_urgent": false,
-      "id": "item_14cc1979faf46a1e",
-      "score": {
-        "topic_score": 2.2,
-        "credibility_score": 2.5,
-        "recency_score": 1.5,
-        "stage_boost": 0.0,
-        "phd_boost": 0.5,
-        "negative_penalty": 0.0,
-        "final_score": 6.7,
-        "matched_topics": [
-          "Edge Computing"
-        ],
-        "reasons": [
-          "✓ Primary topic match: Edge Computing (Abstract)",
-          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
-          "✓ Freshly published (0d ago) (+1.5)",
-          "✓ Open Benchmark / Research Artifact (+0.5)"
-        ]
-      },
-      "intelligence": null,
-      "opportunity_data": null,
-      "raw_metadata": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    {
       "title": "IoT Solutions World Congress 2027 (IOTSWC 2027)",
       "url": "https://www.iotsworldcongress.com/",
       "source": "Fira de Barcelona / Industrial IoT Consortium (Industry Event Announcements)",
@@ -7823,8 +7731,8 @@
       "venue": "Conference CFP",
       "topics": [
         "Distributed Systems",
-        "Edge Computing",
-        "IoT"
+        "IoT",
+        "Edge Computing"
       ],
       "institution": "",
       "location": "",
