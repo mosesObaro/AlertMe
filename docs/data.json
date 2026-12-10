@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-12-09",
-    "total_items": 79,
+    "last_updated": "2026-12-10",
+    "total_items": 78,
     "high_relevance_count": 49,
     "papers_count": 36,
     "conferences_count": 8,
@@ -7620,18 +7620,18 @@
       "alert_mode": "weekly"
     },
     {
-      "title": "[Code/Benchmark] aryanpatil-dev/qsvc-nids-benchmark (★ 0)",
-      "url": "https://github.com/aryanpatil-dev/qsvc-nids-benchmark",
+      "title": "[Code/Benchmark] sidtalia/control_based_planning_benchmarks (★ 0)",
+      "url": "https://github.com/sidtalia/control_based_planning_benchmarks",
       "source": "GitHub Open Source",
       "source_tier": "tier1_academic_standards",
       "item_type": "benchmark_code",
       "authors": [
-        "aryanpatil-dev"
+        "sidtalia"
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-12-09",
-      "discovery_date": "2026-12-09",
+      "publication_date": "2026-12-10",
+      "discovery_date": "2026-12-10",
       "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
       "venue": "GitHub",
       "topics": [],
@@ -7639,53 +7639,7 @@
       "location": "",
       "deadline": null,
       "is_urgent": false,
-      "id": "item_5b0cfe6f084801e4",
-      "score": {
-        "topic_score": 2.2,
-        "credibility_score": 2.5,
-        "recency_score": 1.5,
-        "stage_boost": 0.0,
-        "phd_boost": 0.5,
-        "negative_penalty": 0.0,
-        "final_score": 6.7,
-        "matched_topics": [
-          "Edge Computing"
-        ],
-        "reasons": [
-          "✓ Primary topic match: Edge Computing (Abstract)",
-          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
-          "✓ Freshly published (0d ago) (+1.5)",
-          "✓ Open Benchmark / Research Artifact (+0.5)"
-        ]
-      },
-      "intelligence": null,
-      "opportunity_data": null,
-      "raw_metadata": {
-        "stars": 0,
-        "forks": 0
-      }
-    },
-    {
-      "title": "[Code/Benchmark] makeavelisergio/hicr-benchmark-draft (★ 0)",
-      "url": "https://github.com/makeavelisergio/hicr-benchmark-draft",
-      "source": "GitHub Open Source",
-      "source_tier": "tier1_academic_standards",
-      "item_type": "benchmark_code",
-      "authors": [
-        "makeavelisergio"
-      ],
-      "doi": null,
-      "arxiv_id": null,
-      "publication_date": "2026-12-09",
-      "discovery_date": "2026-12-09",
-      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
-      "venue": "GitHub",
-      "topics": [],
-      "institution": "",
-      "location": "",
-      "deadline": null,
-      "is_urgent": false,
-      "id": "item_6c27ef04fdd2aa6a",
+      "id": "item_7e2d86ebc2f2b0e3",
       "score": {
         "topic_score": 2.2,
         "credibility_score": 2.5,
@@ -7722,8 +7676,8 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-12-09",
-      "discovery_date": "2026-12-09",
+      "publication_date": "2026-12-10",
+      "discovery_date": "2026-12-10",
       "abstract": "[Industry Conference] International executive and technical event dedicated to industrial IoT platforms, cyber-physical automation, connected sensors, and intelligent edge AI. Dates: 2027-05-18 to 2027-05-20. Location: Barcelona, Spain (hybrid). Registration Fee: Free (Digital Expo Pass) / €750 (Full Congress). Subsidies: Free Digital Visitor Pass: 100% Free online access to keynote livestreams and exhibition showcases; Academic Full Congress Pass: €150 (80% discount vs regular €750).",
       "venue": "IoT Solutions World Congress 2027 (IOTSWC 2027) — Barcelona, Spain",
       "topics": [
