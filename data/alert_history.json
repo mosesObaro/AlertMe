@@ -6224,5 +6224,55 @@
     "opportunity_data": null,
     "raw_metadata": {},
     "alert_mode": "daily"
+  },
+  {
+    "title": "[MobiCom] ACM MobiCom 2027 — Call for Papers",
+    "url": "https://sigmobile.org/mobicom",
+    "source": "Curated Conference List (ACM SIGMOBILE)",
+    "source_tier": "tier3_conference",
+    "item_type": "conference_cfp",
+    "authors": [],
+    "doi": null,
+    "arxiv_id": null,
+    "publication_date": "2026-12-15",
+    "discovery_date": "2026-12-15",
+    "abstract": "Submission deadline approaching in approximately 90 days (2027-03-15). Topics: Mobile Computing, Edge AI, Wireless Edge, MEC, Offloading.",
+    "venue": "MobiCom 2027",
+    "topics": [
+      "Mobile Computing",
+      "Edge AI",
+      "Wireless Edge",
+      "MEC",
+      "Offloading"
+    ],
+    "institution": "",
+    "location": "",
+    "deadline": "2027-03-15",
+    "is_urgent": false,
+    "id": "item_f0d4648d4c7a8b12",
+    "score": {
+      "topic_score": 2.2,
+      "credibility_score": 1.5,
+      "recency_score": 1.5,
+      "stage_boost": 1.0,
+      "phd_boost": 0.8,
+      "negative_penalty": 0.0,
+      "final_score": 7.0,
+      "matched_topics": [
+        "MEC",
+        "Edge AI"
+      ],
+      "reasons": [
+        "✓ Primary topic match: Edge AI (Abstract), MEC (Abstract)",
+        "✓ Tier 3 Conference CFP/Venue: Curated Conference List (ACM SIGMOBILE) (+1.5)",
+        "✓ Freshly published (0d ago) (+1.5)",
+        "✓ Matches your current learning stage topic: Edge AI (+1.0)",
+        "✓ Conference CFP / Submission Track (+0.8)"
+      ]
+    },
+    "intelligence": null,
+    "opportunity_data": null,
+    "raw_metadata": {},
+    "alert_mode": "daily"
   }
 ]
