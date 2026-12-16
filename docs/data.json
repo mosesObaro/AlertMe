@@ -1,9 +1,9 @@
 {
   "meta": {
     "last_updated": "2026-12-16",
-    "total_items": 82,
-    "high_relevance_count": 49,
-    "papers_count": 40,
+    "total_items": 83,
+    "high_relevance_count": 50,
+    "papers_count": 41,
     "conferences_count": 9,
     "opportunities_count": 4,
     "scholarships_count": 1,
@@ -14,7 +14,7 @@
       "topic": "Edge AI",
       "direction": "↓",
       "status": "Declining",
-      "recent_count": 4,
+      "recent_count": 5,
       "historical_count": 22
     },
     {
@@ -4345,6 +4345,62 @@
       "alert_mode": "daily"
     },
     {
+      "title": "A Multi-Node Performance Evaluation of Shared Edge AI Inference",
+      "url": "http://arxiv.org/abs/2612.24451v1",
+      "source": "arXiv",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "preprint",
+      "authors": [
+        "Raphael Walcher",
+        "Dragi Kimovski",
+        "Kurt Horvath"
+      ],
+      "doi": null,
+      "arxiv_id": "2612.24451v1",
+      "publication_date": "2026-12-15",
+      "discovery_date": "2026-12-16",
+      "abstract": "Edge-based Artificial Intelligence (AI) enables latency-sensitive applications by moving inference closer to data sources. While previous studies have demonstrated the feasibility of inference offloading for individual edge devices, the scalability of shared inference resources under concurrent workloads remains insufficiently understood. This paper experimentally evaluates a multi-node Edge AI architecture in which three roadside units (RSUs) concurrently offload object detection sharing a Zone Processor (ZP) connected through Wi-Fi 6E. A comprehensive experimental campaign comprising 648 parameter configurations investigates the impact of AI model complexity, capture frame rate, image encoding, and multi-node contention on throughput, latency, and system scalability. The results demonstrate that inference offloading consistently outperforms local execution on resource-constrained RSUs, reducing end-to-end latency by up to two seconds for computationally demanding models. Throughput analysis further reveals model-dependent computational saturation limits of approximately 18 FPS, 9 FPS, and 3 FPS aggregate throughput for YOLOv5n, YOLOv5s, and YOLOv5m, respectively. Latency component analysis shows that inference execution and the resulting queue waiting account for more than 95% of the end-to-end latency, whereas transmission contributes only a small and nearly constant fraction. These findings establish model complexity and shared inference capacity, rather than communication latency, as the dominant factors governing the performance and scalability of shared Edge AI deployments.",
+      "venue": "arXiv CS",
+      "topics": [
+        "cs.DC",
+        "cs.AI"
+      ],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "arxiv_647f2d40578d605e",
+      "score": {
+        "topic_score": 2.8,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 1.0,
+        "phd_boost": 0.0,
+        "negative_penalty": 0.0,
+        "final_score": 7.8,
+        "matched_topics": [
+          "Edge AI"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge AI (Title)",
+          "✓ Tier 1 Academic/Standards source: arXiv (+2.5)",
+          "✓ Freshly published (1d ago) (+1.5)",
+          "✓ Matches your current learning stage topic: Edge AI (+1.0)"
+        ]
+      },
+      "intelligence": {
+        "why_it_matters": "This work investigates cs.DC and cs.AI. It targets key performance dimensions relevant to Edge Computing PhD preparation.",
+        "research_problem": "While previous studies have demonstrated the feasibility of inference offloading for individual edge devices, the scalability of shared inference resources under concurrent workloads remains insufficiently understood",
+        "methodology": "This paper experimentally evaluates a multi-node Edge AI architecture in which three roadside units (RSUs) concurrently offload object detection sharing a Zone Processor (ZP) connected through Wi-Fi 6E",
+        "key_contribution": "The results demonstrate that inference offloading consistently outperforms local execution on resource-constrained RSUs, reducing end-to-end latency by up to two seconds for computationally demanding models",
+        "potential_gap": "Potential research direction — requires validation through deeper literature review: Examine whether the proposed methodology scales under heterogeneous, resource-constrained edge devices and dynamic wireless channel conditions.",
+        "relevance_to_phd": "7.8/10",
+        "is_ai_generated": false
+      },
+      "opportunity_data": null,
+      "raw_metadata": {}
+    },
+    {
       "title": "Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras",
       "url": "http://arxiv.org/abs/2611.32517v1",
       "source": "arXiv",
@@ -7499,8 +7555,8 @@
         "negative_penalty": 0.0,
         "final_score": 6.8,
         "matched_topics": [
-          "Edge Computing",
-          "Mobile Edge Computing"
+          "Mobile Edge Computing",
+          "Edge Computing"
         ],
         "reasons": [
           "✓ Primary topic match: Edge Computing (Title), Mobile Edge Computing (Abstract)",
@@ -7949,8 +8005,8 @@
         "negative_penalty": 0.0,
         "final_score": 6.5,
         "matched_topics": [
-          "Federated Learning",
-          "Edge Intelligence"
+          "Edge Intelligence",
+          "Federated Learning"
         ],
         "reasons": [
           "✓ Primary topic match: Edge Intelligence (Title)",
