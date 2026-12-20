@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_updated": "2026-12-20",
-    "total_items": 82,
+    "total_items": 83,
     "high_relevance_count": 50,
     "papers_count": 39,
     "conferences_count": 9,
@@ -7727,13 +7727,13 @@
       "alert_mode": "weekly"
     },
     {
-      "title": "[Code/Benchmark] eventsalsa/benchmarks (★ 0)",
-      "url": "https://github.com/eventsalsa/benchmarks",
+      "title": "[Code/Benchmark] sirishayenuganti/Qdrant_benchmarking (★ 0)",
+      "url": "https://github.com/sirishayenuganti/Qdrant_benchmarking",
       "source": "GitHub Open Source",
       "source_tier": "tier1_academic_standards",
       "item_type": "benchmark_code",
       "authors": [
-        "eventsalsa"
+        "sirishayenuganti"
       ],
       "doi": null,
       "arxiv_id": null,
@@ -7746,7 +7746,53 @@
       "location": "",
       "deadline": null,
       "is_urgent": false,
-      "id": "item_37c2527e8656a2e3",
+      "id": "item_50e023692e62b96b",
+      "score": {
+        "topic_score": 2.2,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 0.0,
+        "phd_boost": 0.5,
+        "negative_penalty": 0.0,
+        "final_score": 6.7,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Abstract)",
+          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
+          "✓ Freshly published (0d ago) (+1.5)",
+          "✓ Open Benchmark / Research Artifact (+0.5)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
+      "raw_metadata": {
+        "stars": 0,
+        "forks": 0
+      }
+    },
+    {
+      "title": "[Code/Benchmark] JWilhelm/CP2K_RI_RS_GW_slab_Gamma_point_benchmark (★ 0)",
+      "url": "https://github.com/JWilhelm/CP2K_RI_RS_GW_slab_Gamma_point_benchmark",
+      "source": "GitHub Open Source",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "benchmark_code",
+      "authors": [
+        "JWilhelm"
+      ],
+      "doi": null,
+      "arxiv_id": null,
+      "publication_date": "2026-12-20",
+      "discovery_date": "2026-12-20",
+      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
+      "venue": "GitHub",
+      "topics": [],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "item_b148e84ec6244c86",
       "score": {
         "topic_score": 2.2,
         "credibility_score": 2.5,
