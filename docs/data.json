@@ -1,9 +1,9 @@
 {
   "meta": {
-    "last_updated": "2026-12-24",
-    "total_items": 79,
+    "last_updated": "2026-12-25",
+    "total_items": 82,
     "high_relevance_count": 50,
-    "papers_count": 37,
+    "papers_count": 39,
     "conferences_count": 9,
     "opportunities_count": 4,
     "scholarships_count": 1,
@@ -7520,6 +7520,53 @@
       "alert_mode": "weekly"
     },
     {
+      "title": "PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing",
+      "url": "http://arxiv.org/abs/2612.36821v1",
+      "source": "arXiv",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "preprint",
+      "authors": [
+        "Diego Cajaraville-Aboy",
+        "Ana Fernández-Vilas",
+        "Rebeca P. Díaz-Redondo",
+        "Manuel Fernández-Veiga"
+      ],
+      "doi": null,
+      "arxiv_id": "2612.36821v1",
+      "publication_date": "2026-12-22",
+      "discovery_date": "2026-12-25",
+      "abstract": "Combining coded computation with efficient resource selection can reduce processing delays for distributed applications at the network edge, but computation placement for concurrent tasks becomes more complex as the workload and the number of devices grow. In this paper, we propose PACTO, a scalable and model-free deep reinforcement learning method for coded task offloading to efficiently distribute workloads in device-to-device (D2D)-assisted edge environments. The PACTO architecture is based on Transformer-based encoding and parallel scheduling mechanisms that shorten scheduling time while supporting large workloads and networks. We evaluate the proposal through discrete-event simulations that show how scheduling time is roughly halved for large task batches. Moreover, the PACTO policy extends to systems with up to 100 devices without size-specific retraining, while workload-distribution efficiency improves over equivalent sequential approaches and near-optimal benchmarks.",
+      "venue": "arXiv CS",
+      "topics": [
+        "cs.DC"
+      ],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "arxiv_ebcc7efb06a04550",
+      "score": {
+        "topic_score": 2.8,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 0.0,
+        "phd_boost": 0.0,
+        "negative_penalty": 0.0,
+        "final_score": 6.8,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Title)",
+          "✓ Tier 1 Academic/Standards source: arXiv (+2.5)",
+          "✓ Freshly published (3d ago) (+1.5)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
+      "raw_metadata": {}
+    },
+    {
       "title": "SOFIA: A Neuro-Symbolic Edge Intelligence Framework for Sustainable, Explainable, and Sovereign AI Based on Edge-Cloud Continuum, Data Gravity, and Knowledge Gravity Principles",
       "url": "https://doi.org/10.5281/zenodo.23845154",
       "source": "OpenAlex",
@@ -7727,6 +7774,52 @@
       "alert_mode": "weekly"
     },
     {
+      "title": "[Code/Benchmark] stmeehee/gta-benchmark (★ 0)",
+      "url": "https://github.com/stmeehee/gta-benchmark",
+      "source": "GitHub Open Source",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "benchmark_code",
+      "authors": [
+        "stmeehee"
+      ],
+      "doi": null,
+      "arxiv_id": null,
+      "publication_date": "2026-12-25",
+      "discovery_date": "2026-12-25",
+      "abstract": "Open source edge computing repository. (Stars: 0, Forks: 0)",
+      "venue": "GitHub",
+      "topics": [],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "item_3eee283075f70e30",
+      "score": {
+        "topic_score": 2.2,
+        "credibility_score": 2.5,
+        "recency_score": 1.5,
+        "stage_boost": 0.0,
+        "phd_boost": 0.5,
+        "negative_penalty": 0.0,
+        "final_score": 6.7,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Abstract)",
+          "✓ Tier 1 Academic/Standards source: GitHub Open Source (+2.5)",
+          "✓ Freshly published (0d ago) (+1.5)",
+          "✓ Open Benchmark / Research Artifact (+0.5)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
+      "raw_metadata": {
+        "stars": 0,
+        "forks": 0
+      }
+    },
+    {
       "title": "IoT Solutions World Congress 2027 (IOTSWC 2027)",
       "url": "https://www.iotsworldcongress.com/",
       "source": "Fira de Barcelona / Industrial IoT Consortium (Industry Event Announcements)",
@@ -7737,8 +7830,8 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-12-24",
-      "discovery_date": "2026-12-24",
+      "publication_date": "2026-12-25",
+      "discovery_date": "2026-12-25",
       "abstract": "[Industry Conference] International executive and technical event dedicated to industrial IoT platforms, cyber-physical automation, connected sensors, and intelligent edge AI. Dates: 2027-05-18 to 2027-05-20. Location: Barcelona, Spain (hybrid). Registration Fee: Free (Digital Expo Pass) / €750 (Full Congress). Subsidies: Free Digital Visitor Pass: 100% Free online access to keynote livestreams and exhibition showcases; Academic Full Congress Pass: €150 (80% discount vs regular €750).",
       "venue": "IoT Solutions World Congress 2027 (IOTSWC 2027) — Barcelona, Spain",
       "topics": [
@@ -7819,6 +7912,55 @@
         "description": "International executive and technical event dedicated to industrial IoT platforms, cyber-physical automation, connected sensors, and intelligent edge AI.",
         "relevance_score": 6.7
       },
+      "raw_metadata": {}
+    },
+    {
+      "title": "DriveCache: On-Board Compute Caching for Scalable Vehicular Edge Computing Networks",
+      "url": "http://arxiv.org/abs/2612.34149v1",
+      "source": "arXiv",
+      "source_tier": "tier1_academic_standards",
+      "item_type": "preprint",
+      "authors": [
+        "Suvarthi Sarkar",
+        "Aditya Gupta",
+        "Salil Kashyap",
+        "Aryabartta Sahu"
+      ],
+      "doi": null,
+      "arxiv_id": "2612.34149v1",
+      "publication_date": "2026-12-21",
+      "discovery_date": "2026-12-25",
+      "abstract": "The growing demand for autonomous vehicles (AVs) has led to a surge in real-time sensor data. This demands high computational power for safe navigation. Vehicular edge computing (VEC) enables AVs to offload such computational tasks to roadside base stations (BSs), but frequent redundant processing of similar scenes unnecessarily increases latency, energy use, and limits scalability. This paper proposes \\textit{DriveCache}, a compute caching-enabled framework that performs on-board computational reuse in AVs. Unlike traditional methods of compute caching, where caching occurs only at the BS, \\textit{DriveCache} introduces a lightweight profile-based similarity-matching module on the vehicle. Each AV pre-downloads video data and the corresponding perception outputs for to-be-travelled routes if not cached. During travel, the AV compares real-time frames with pre-downloaded frames indexed by location and direction. Similar frames reuse pre-downloaded results, while dissimilar ones are sent to the BS for YOLO-based object detection and depth estimation. This approach reduces redundant offloading, is computationally efficient, requires minimal on-board processing resources, and lowers average latency and energy consumption. It also improves BS scalability by reducing the request load from AVs, making it a practical, low-overhead, and easily deployable enhancement to existing VEC systems. Based on our experiments on a real-world testbed, \\textit{DriveCache} reduces overall mean latency by 66.26-78.22\\% and increases the scalability of BS bandwidth and processing by 3.94-6.75 times compared to vanilla VEC without AV-side caching and pre-processing across diverse road and traffic scenarios.",
+      "venue": "arXiv CS",
+      "topics": [
+        "cs.DC",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "institution": "",
+      "location": "",
+      "deadline": null,
+      "is_urgent": false,
+      "id": "arxiv_75f53fbf2186d342",
+      "score": {
+        "topic_score": 2.8,
+        "credibility_score": 2.5,
+        "recency_score": 1.2,
+        "stage_boost": 0.0,
+        "phd_boost": 0.0,
+        "negative_penalty": 0.0,
+        "final_score": 6.5,
+        "matched_topics": [
+          "Edge Computing"
+        ],
+        "reasons": [
+          "✓ Primary topic match: Edge Computing (Title)",
+          "✓ Tier 1 Academic/Standards source: arXiv (+2.5)",
+          "✓ Published within last week (4d ago) (+1.2)"
+        ]
+      },
+      "intelligence": null,
+      "opportunity_data": null,
       "raw_metadata": {}
     }
   ]

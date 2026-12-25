@@ -8898,5 +8898,177 @@
       "cs.LG",
       "cs.DC"
     ]
+  },
+  "Diego Cajaraville-Aboy": {
+    "name": "Diego Cajaraville-Aboy",
+    "institution": "Academic Institution",
+    "country": "International",
+    "department": "",
+    "profile_url": "",
+    "lab_website": "",
+    "research_areas": [
+      "cs.DC"
+    ],
+    "academic_fit_score": 8.5,
+    "recruitment_status": "not_verified",
+    "recruitment_evidence": "",
+    "recruitment_quote": "",
+    "recent_papers": [
+      {
+        "title": "PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing",
+        "url": "http://arxiv.org/abs/2612.36821v1",
+        "date": "2026-12-22",
+        "venue": "arXiv CS",
+        "score": 6.8
+      }
+    ],
+    "publication_count": 1,
+    "citations_indicator": "",
+    "h_index": null,
+    "orcid": null,
+    "openalex_id": null,
+    "semantic_scholar_url": null,
+    "google_scholar_url": null,
+    "last_checked": "2026-12-25",
+    "current_opportunities": [],
+    "reasons": [
+      "Academic Fit: ✓ Strong Edge Computing research fit: edge computing",
+      "• Active researcher in target field; current recruitment status pending lab confirmation",
+      "• Location: International (Outside primary 6 target countries)"
+    ],
+    "composite_score": 6.0,
+    "average_relevance": 6.8,
+    "topics": [
+      "cs.DC"
+    ]
+  },
+  "Ana Fernández-Vilas": {
+    "name": "Ana Fernández-Vilas",
+    "institution": "Academic Institution",
+    "country": "International",
+    "department": "",
+    "profile_url": "",
+    "lab_website": "",
+    "research_areas": [
+      "cs.DC"
+    ],
+    "academic_fit_score": 8.5,
+    "recruitment_status": "not_verified",
+    "recruitment_evidence": "",
+    "recruitment_quote": "",
+    "recent_papers": [
+      {
+        "title": "PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing",
+        "url": "http://arxiv.org/abs/2612.36821v1",
+        "date": "2026-12-22",
+        "venue": "arXiv CS",
+        "score": 6.8
+      }
+    ],
+    "publication_count": 1,
+    "citations_indicator": "",
+    "h_index": null,
+    "orcid": null,
+    "openalex_id": null,
+    "semantic_scholar_url": null,
+    "google_scholar_url": null,
+    "last_checked": "2026-12-25",
+    "current_opportunities": [],
+    "reasons": [
+      "Academic Fit: ✓ Strong Edge Computing research fit: edge computing",
+      "• Active researcher in target field; current recruitment status pending lab confirmation",
+      "• Location: International (Outside primary 6 target countries)"
+    ],
+    "composite_score": 6.0,
+    "average_relevance": 6.8,
+    "topics": [
+      "cs.DC"
+    ]
+  },
+  "Rebeca P. Díaz-Redondo": {
+    "name": "Rebeca P. Díaz-Redondo",
+    "institution": "Academic Institution",
+    "country": "International",
+    "department": "",
+    "profile_url": "",
+    "lab_website": "",
+    "research_areas": [
+      "cs.DC"
+    ],
+    "academic_fit_score": 8.5,
+    "recruitment_status": "not_verified",
+    "recruitment_evidence": "",
+    "recruitment_quote": "",
+    "recent_papers": [
+      {
+        "title": "PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing",
+        "url": "http://arxiv.org/abs/2612.36821v1",
+        "date": "2026-12-22",
+        "venue": "arXiv CS",
+        "score": 6.8
+      }
+    ],
+    "publication_count": 1,
+    "citations_indicator": "",
+    "h_index": null,
+    "orcid": null,
+    "openalex_id": null,
+    "semantic_scholar_url": null,
+    "google_scholar_url": null,
+    "last_checked": "2026-12-25",
+    "current_opportunities": [],
+    "reasons": [
+      "Academic Fit: ✓ Strong Edge Computing research fit: edge computing",
+      "• Active researcher in target field; current recruitment status pending lab confirmation",
+      "• Location: International (Outside primary 6 target countries)"
+    ],
+    "composite_score": 6.0,
+    "average_relevance": 6.8,
+    "topics": [
+      "cs.DC"
+    ]
+  },
+  "Manuel Fernández-Veiga": {
+    "name": "Manuel Fernández-Veiga",
+    "institution": "Academic Institution",
+    "country": "International",
+    "department": "",
+    "profile_url": "",
+    "lab_website": "",
+    "research_areas": [
+      "cs.DC"
+    ],
+    "academic_fit_score": 8.5,
+    "recruitment_status": "not_verified",
+    "recruitment_evidence": "",
+    "recruitment_quote": "",
+    "recent_papers": [
+      {
+        "title": "PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing",
+        "url": "http://arxiv.org/abs/2612.36821v1",
+        "date": "2026-12-22",
+        "venue": "arXiv CS",
+        "score": 6.8
+      }
+    ],
+    "publication_count": 1,
+    "citations_indicator": "",
+    "h_index": null,
+    "orcid": null,
+    "openalex_id": null,
+    "semantic_scholar_url": null,
+    "google_scholar_url": null,
+    "last_checked": "2026-12-25",
+    "current_opportunities": [],
+    "reasons": [
+      "Academic Fit: ✓ Strong Edge Computing research fit: edge computing",
+      "• Active researcher in target field; current recruitment status pending lab confirmation",
+      "• Location: International (Outside primary 6 target countries)"
+    ],
+    "composite_score": 6.0,
+    "average_relevance": 6.8,
+    "topics": [
+      "cs.DC"
+    ]
   }
 }
