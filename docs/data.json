@@ -7727,13 +7727,13 @@
       "alert_mode": "weekly"
     },
     {
-      "title": "[Code/Benchmark] tosi29/mcp-parallel-benchmark (★ 0)",
-      "url": "https://github.com/tosi29/mcp-parallel-benchmark",
+      "title": "[Code/Benchmark] hushmonkey/makefun-u-luna-dev-exact-set-cover-benchmark-python-1efc1918 (★ 0)",
+      "url": "https://github.com/hushmonkey/makefun-u-luna-dev-exact-set-cover-benchmark-python-1efc1918",
       "source": "GitHub Open Source",
       "source_tier": "tier1_academic_standards",
       "item_type": "benchmark_code",
       "authors": [
-        "tosi29"
+        "hushmonkey"
       ],
       "doi": null,
       "arxiv_id": null,
@@ -7746,7 +7746,7 @@
       "location": "",
       "deadline": null,
       "is_urgent": false,
-      "id": "item_4653658be920dce5",
+      "id": "item_a53e4c4deab37550",
       "score": {
         "topic_score": 2.2,
         "credibility_score": 2.5,
