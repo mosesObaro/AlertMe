@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "total_items": 80,
     "high_relevance_count": 50,
     "papers_count": 38,
@@ -18,6 +18,13 @@
       "historical_count": 24
     },
     {
+      "topic": "Resource Allocation",
+      "direction": "↓",
+      "status": "Declining",
+      "recent_count": 2,
+      "historical_count": 9
+    },
+    {
       "topic": "Federated Learning",
       "direction": "↓",
       "status": "Declining",
@@ -30,13 +37,6 @@
       "status": "Declining",
       "recent_count": 1,
       "historical_count": 3
-    },
-    {
-      "topic": "Resource Allocation",
-      "direction": "↓",
-      "status": "Declining",
-      "recent_count": 1,
-      "historical_count": 9
     },
     {
       "topic": "TinyML",
@@ -7737,8 +7737,8 @@
       ],
       "doi": null,
       "arxiv_id": null,
-      "publication_date": "2026-12-29",
-      "discovery_date": "2026-12-29",
+      "publication_date": "2026-12-30",
+      "discovery_date": "2026-12-30",
       "abstract": "[Industry Conference] International executive and technical event dedicated to industrial IoT platforms, cyber-physical automation, connected sensors, and intelligent edge AI. Dates: 2027-05-18 to 2027-05-20. Location: Barcelona, Spain (hybrid). Registration Fee: Free (Digital Expo Pass) / €750 (Full Congress). Subsidies: Free Digital Visitor Pass: 100% Free online access to keynote livestreams and exhibition showcases; Academic Full Congress Pass: €150 (80% discount vs regular €750).",
       "venue": "IoT Solutions World Congress 2027 (IOTSWC 2027) — Barcelona, Spain",
       "topics": [
@@ -7822,46 +7822,50 @@
       "raw_metadata": {}
     },
     {
-      "title": "PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing",
-      "url": "http://arxiv.org/abs/2612.36821v1",
+      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "url": "http://arxiv.org/abs/2612.47113v1",
       "source": "arXiv",
       "source_tier": "tier1_academic_standards",
       "item_type": "preprint",
       "authors": [
-        "Diego Cajaraville-Aboy",
-        "Ana Fernández-Vilas",
-        "Rebeca P. Díaz-Redondo",
-        "Manuel Fernández-Veiga"
+        "Hamid Saeedi",
+        "Ali Nouruzi"
       ],
-      "doi": null,
-      "arxiv_id": "2612.36821v1",
-      "publication_date": "2026-12-22",
-      "discovery_date": "2026-12-29",
-      "abstract": "Combining coded computation with efficient resource selection can reduce processing delays for distributed applications at the network edge, but computation placement for concurrent tasks becomes more complex as the workload and the number of devices grow. In this paper, we propose PACTO, a scalable and model-free deep reinforcement learning method for coded task offloading to efficiently distribute workloads in device-to-device (D2D)-assisted edge environments. The PACTO architecture is based on Transformer-based encoding and parallel scheduling mechanisms that shorten scheduling time while supporting large workloads and networks. We evaluate the proposal through discrete-event simulations that show how scheduling time is roughly halved for large task batches. Moreover, the PACTO policy extends to systems with up to 100 devices without size-specific retraining, while workload-distribution efficiency improves over equivalent sequential approaches and near-optimal benchmarks.",
+      "doi": "10.3390/s25226892",
+      "arxiv_id": "2612.47113v1",
+      "publication_date": "2026-12-29",
+      "discovery_date": "2026-12-30",
+      "abstract": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.",
       "venue": "arXiv CS",
       "topics": [
-        "cs.DC"
+        "cs.DC",
+        "cs.AI",
+        "eess.SP"
       ],
       "institution": "",
       "location": "",
       "deadline": null,
       "is_urgent": false,
-      "id": "arxiv_ebcc7efb06a04550",
+      "id": "doi_ae4dc1d5db0f49a0",
       "score": {
-        "topic_score": 2.8,
+        "topic_score": 2.6,
         "credibility_score": 2.5,
-        "recency_score": 1.2,
+        "recency_score": 1.5,
         "stage_boost": 0.0,
         "phd_boost": 0.0,
         "negative_penalty": 0.0,
-        "final_score": 6.5,
+        "final_score": 6.6,
         "matched_topics": [
+          "Resource Allocation",
+          "MEC",
+          "Multi-access Edge Computing",
           "Edge Computing"
         ],
         "reasons": [
-          "✓ Primary topic match: Edge Computing (Title)",
+          "✓ Primary topic match: Edge Computing (Abstract), Multi-access Edge Computing (Abstract)",
+          "✓ Key research area match: Resource Allocation (+0.4)",
           "✓ Tier 1 Academic/Standards source: arXiv (+2.5)",
-          "✓ Published within last week (7d ago) (+1.2)"
+          "✓ Freshly published (1d ago) (+1.5)"
         ]
       },
       "intelligence": null,
