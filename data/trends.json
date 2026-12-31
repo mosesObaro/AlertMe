@@ -35,6 +35,13 @@
     "historical_count": 7
   },
   {
+    "topic": "Split Learning",
+    "direction": "↑",
+    "status": "Rising",
+    "recent_count": 1,
+    "historical_count": 0
+  },
+  {
     "topic": "6G + Edge",
     "direction": "→",
     "status": "Stable",
@@ -61,13 +68,6 @@
     "status": "Declining",
     "recent_count": 0,
     "historical_count": 4
-  },
-  {
-    "topic": "Split Learning",
-    "direction": "→",
-    "status": "Stable",
-    "recent_count": 0,
-    "historical_count": 0
   },
   {
     "topic": "Edge Caching",
